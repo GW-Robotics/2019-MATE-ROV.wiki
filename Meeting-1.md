@@ -66,8 +66,3 @@ Committing changes to existing files
 $ git commit -am "Made changes to files"
 $ git push
 ```
-## Other useful resources
-* [Learn X in Y minutes](https://learnxinyminutes.com/)
-* [Raspberry Pi docs](https://www.raspberrypi.org/documentation/)
-* [gpiozero docs](https://gpiozero.readthedocs.io/en/stable/)
-* [Python3 docs](https://docs.python.org/3/)
