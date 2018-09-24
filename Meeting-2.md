@@ -62,6 +62,7 @@ for i in range(5):
 Much more in depth overview: https://learnxinyminutes.com/docs/python3/
 ## Raspberry Pi
 GPIO Pins allow the raspberry pi to output voltage and read inputs from electronic devices.
+
 ![GPIO Pins](https://imgur.com/download/HvlPR6n)
 ### Example code using gpiozero library
 ```python3
